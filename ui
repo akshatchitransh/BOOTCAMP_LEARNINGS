@@ -1,0 +1,41 @@
+1. font spacing content color
+FONTS->
+
+woff file create karte hain and host karte hain jese fancyff.com
+WAY1
+
+@font-face{
+    limk
+    and name
+}
+
+#topbar{
+    font-family : fancy-font
+}
+
+Way2 
+ GOOGLE FONTS-> select font -> take path-> 
+ <link href ="path to css file" rel="stylesheet" preconnect , dns/> in css 
+
+#topbar{
+    font-family :check on that url ek naam hoga
+}
+always use url only do not copy it on your code base , kuki caching ho sakti hai to hard coded hoga to baar baar backend hit hoga despite of  
+
+
+ref-motion.dev
+framer motion 
+
+tailwind css color generator
+
+gradients dekh lena bhot sundar tha full body pre
+
+make subtle colors
+
+hover effects -> see hoe to put
+
+border radius
+ transition
+ cursor:pointer
+
+ 
